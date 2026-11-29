@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28",
- "updated_utc": "2026-11-28T12:50Z",
+ "updated": "2026-11-29",
+ "updated_utc": "2026-11-29T02:05Z",
  "primary": {
   "source": "Google Scholar",
-  "citations": 20927,
+  "citations": 20991,
   "h_index": 72,
   "i10_index": 192,
-  "as_of": "2026-11-21"
+  "as_of": "2026-11-29"
  },
  "publications": 289,
  "publications_by_type": {
@@ -101,10 +101,10 @@
   ],
   "as_of": "2026-11-28",
   "url": "https://openalex.org/A5036505076",
-  "checked": "2026-11-28"
+  "checked": "2026-11-29"
  },
  "scholar": {
-  "citations": 20927,
+  "citations": 20991,
   "h_index": 72,
   "i10_index": 192,
   "by_year": [
@@ -142,11 +142,11 @@
    },
    {
     "year": 2021,
-    "citations": 2019
+    "citations": 2020
    },
    {
     "year": 2022,
-    "citations": 2034
+    "citations": 2033
    },
    {
     "year": 2023,
@@ -154,19 +154,19 @@
    },
    {
     "year": 2024,
-    "citations": 2396
+    "citations": 2394
    },
    {
     "year": 2025,
-    "citations": 2720
+    "citations": 2719
    },
    {
     "year": 2026,
-    "citations": 2217
+    "citations": 2275
    }
   ],
   "via": "Google Scholar",
-  "as_of": "2026-11-21"
+  "as_of": "2026-11-29"
  },
  "by_year": [
   {
@@ -203,11 +203,11 @@
   },
   {
    "year": 2021,
-   "citations": 2019
+   "citations": 2020
   },
   {
    "year": 2022,
-   "citations": 2034
+   "citations": 2033
   },
   {
    "year": 2023,
@@ -215,15 +215,15 @@
   },
   {
    "year": 2024,
-   "citations": 2396
+   "citations": 2394
   },
   {
    "year": 2025,
-   "citations": 2720
+   "citations": 2719
   },
   {
    "year": 2026,
-   "citations": 2217
+   "citations": 2275
   }
  ],
  "by_year_source": "Google Scholar"
