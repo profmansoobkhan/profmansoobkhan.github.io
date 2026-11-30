@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "count": 289,
  "citation_source": "OpenAlex",
  "items": [
@@ -1971,7 +1971,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jre.2022.09.003",
    "url": "https://doi.org/10.1016/j.jre.2022.09.003",
-   "citations": 212,
+   "citations": 213,
    "authors": [
     "Shaidatul Najihah Matussin",
     "Mohammad Hilni Harunsani",
@@ -2005,7 +2005,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.3c01199",
    "url": "https://doi.org/10.1021/acsomega.3c01199",
-   "citations": 133,
+   "citations": 134,
    "authors": [
     "Khadijat Olabisi Abdulwahab",
     "Mohammad Mansoob Khan",
@@ -2493,7 +2493,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.2c01314",
    "url": "https://doi.org/10.1021/acsomega.2c01314",
-   "citations": 154,
+   "citations": 155,
    "authors": [
     "Ashmalina Rahman",
     "James R. Jennings",
@@ -2630,7 +2630,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02733-9",
    "url": "https://doi.org/10.1007/s00449-022-02733-9",
-   "citations": 216,
+   "citations": 217,
    "authors": [
     "Vinda Puspasari",
     "Aga Ridhova",
@@ -3025,7 +3025,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jece.2021.105481",
    "url": "https://doi.org/10.1016/j.jece.2021.105481",
-   "citations": 65,
+   "citations": 66,
    "authors": [
     "Ashmalina Rahman",
     "Ai Ling Tan",
@@ -3044,7 +3044,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-021-02530-w",
    "url": "https://doi.org/10.1007/s00449-021-02530-w",
-   "citations": 140,
+   "citations": 143,
    "authors": [
     "Ashmalina Rahman",
     "Mohammad Hilni Harunsani",
