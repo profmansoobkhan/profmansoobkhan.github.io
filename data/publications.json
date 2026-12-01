@@ -992,7 +992,7 @@
    "type": "Journal article",
    "doi": "10.1021/bk-2025-1518.ch007",
    "url": "https://doi.org/10.1021/bk-2025-1518.ch007",
-   "citations": 7,
+   "citations": 8,
    "authors": [
     "Kingsley Tamunokuro Amakiri",
     "Mohammad Mansoob Khan"
@@ -1152,7 +1152,7 @@
    "type": "Journal article",
    "doi": "10.1007/s10661-024-12843-4",
    "url": "https://doi.org/10.1007/s10661-024-12843-4",
-   "citations": 8,
+   "citations": 9,
    "authors": [
     "Nelligere Arkeswaraiah Chamaraja",
     "Mohammad Mansoob Khan",
@@ -1711,7 +1711,7 @@
    "type": "Journal article",
    "doi": "10.3389/fenvs.2023.1112019",
    "url": "https://doi.org/10.3389/fenvs.2023.1112019",
-   "citations": 40,
+   "citations": 41,
    "authors": [
     "Larbi El Hammari",
     "Rinad Hamed",
@@ -1971,7 +1971,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jre.2022.09.003",
    "url": "https://doi.org/10.1016/j.jre.2022.09.003",
-   "citations": 213,
+   "citations": 214,
    "authors": [
     "Shaidatul Najihah Matussin",
     "Mohammad Hilni Harunsani",
@@ -2005,7 +2005,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.3c01199",
    "url": "https://doi.org/10.1021/acsomega.3c01199",
-   "citations": 134,
+   "citations": 135,
    "authors": [
     "Khadijat Olabisi Abdulwahab",
     "Mohammad Mansoob Khan",
@@ -2197,7 +2197,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.catcom.2022.106556",
    "url": "https://doi.org/10.1016/j.catcom.2022.106556",
-   "citations": 85,
+   "citations": 86,
    "authors": [
     "Amiezatul Amirulsyafiee",
     "Mohammad Mansoob Khan",
@@ -2309,7 +2309,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.marpolbul.2022.113478",
    "url": "https://doi.org/10.1016/j.marpolbul.2022.113478",
-   "citations": 29,
+   "citations": 30,
    "authors": [
     "Huan Chiao Lee",
     "Mohammad Mansoob Khan",
@@ -2887,7 +2887,7 @@
    "type": "Book",
    "doi": "10.1016/c2019-0-01819-5",
    "url": "https://doi.org/10.1016/c2019-0-01819-5",
-   "citations": 68,
+   "citations": 69,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -2920,7 +2920,7 @@
    "type": "Journal article",
    "doi": "10.1039/d1tb00248a",
    "url": "https://doi.org/10.1039/d1tb00248a",
-   "citations": 177,
+   "citations": 178,
    "authors": [
     "Siti Najihah Naidi",
     "Mohammad Hilni Harunsani",
@@ -3558,7 +3558,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-017-1846-3",
    "url": "https://doi.org/10.1007/s00449-017-1846-3",
-   "citations": 225,
+   "citations": 226,
    "authors": [
     "Azhar Ullah Khan",
     "Nazia Malik",
@@ -3807,7 +3807,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-017-06139-6",
    "url": "https://doi.org/10.1038/s41598-017-06139-6",
-   "citations": 323,
+   "citations": 324,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -3973,7 +3973,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5nj03478g",
    "url": "https://doi.org/10.1039/c5nj03478g",
-   "citations": 756,
+   "citations": 758,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4380,7 +4380,7 @@
    "type": "Journal article",
    "doi": "10.1039/c4ra00861h",
    "url": "https://doi.org/10.1039/c4ra00861h",
-   "citations": 371,
+   "citations": 372,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4518,7 +4518,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3ta14052k",
    "url": "https://doi.org/10.1039/c3ta14052k",
-   "citations": 924,
+   "citations": 925,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4546,7 +4546,7 @@
    "title": "Highly visible light active Ag@ZnO nanocomposites synthesized by gel-combustion route",
    "year": 2013,
    "month": 8,
-   "venue": "Journal of Industrial and Engineering Chemistry",
+   "venue": null,
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.08.006",
    "url": "https://doi.org/10.1016/j.jiec.2013.08.006",
@@ -4579,7 +4579,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3nr02678g",
    "url": "https://doi.org/10.1039/c3nr02678g",
-   "citations": 647,
+   "citations": 648,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4710,7 +4710,7 @@
    "type": "Journal article",
    "doi": "10.1007/s11051-012-1051-x",
    "url": "https://doi.org/10.1007/s11051-012-1051-x",
-   "citations": 38,
+   "citations": 39,
    "authors": [
     "Shafeer Kalathil",
     "Mohammad Mansoob Khan",
@@ -4745,7 +4745,7 @@
    "type": "Journal article",
    "doi": "10.5012/bkcs.2012.33.8.2592",
    "url": "https://doi.org/10.5012/bkcs.2012.33.8.2592",
-   "citations": 98,
+   "citations": 99,
    "authors": [
     "Mohammad Mansoob Khan",
     "Shafeer Kalathil",
