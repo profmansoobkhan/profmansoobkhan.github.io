@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "count": 289,
  "citation_source": "OpenAlex",
  "items": [
@@ -696,7 +696,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-443-28913-2.00010-1",
    "url": "https://doi.org/10.1016/b978-0-443-28913-2.00010-1",
-   "citations": 0,
+   "citations": 1,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -1137,7 +1137,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mssp.2024.108634",
    "url": "https://doi.org/10.1016/j.mssp.2024.108634",
-   "citations": 37,
+   "citations": 38,
    "authors": [
     "Mohammad Mansoob Khan",
     "Khadijat Olabisi Abdulwahab"
@@ -2005,7 +2005,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.3c01199",
    "url": "https://doi.org/10.1021/acsomega.3c01199",
-   "citations": 135,
+   "citations": 136,
    "authors": [
     "Khadijat Olabisi Abdulwahab",
     "Mohammad Mansoob Khan",
@@ -2257,7 +2257,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jscs.2022.101534",
    "url": "https://doi.org/10.1016/j.jscs.2022.101534",
-   "citations": 19,
+   "citations": 20,
    "authors": [
     "Chun Mun Khor",
     "Mohammad Mansoob Khan",
@@ -2630,7 +2630,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02733-9",
    "url": "https://doi.org/10.1007/s00449-022-02733-9",
-   "citations": 217,
+   "citations": 218,
    "authors": [
     "Vinda Puspasari",
     "Aga Ridhova",
@@ -3807,7 +3807,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-017-06139-6",
    "url": "https://doi.org/10.1038/s41598-017-06139-6",
-   "citations": 324,
+   "citations": 325,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -4448,7 +4448,7 @@
    "title": "Enhanced thermoelectric performance and ammonia sensing properties of sulfonated polyaniline/graphene thin films",
    "year": 2014,
    "month": null,
-   "venue": null,
+   "venue": "Materials Letters",
    "type": "Journal article",
    "doi": "10.1016/j.matlet.2013.09.098",
    "url": "https://doi.org/10.1016/j.matlet.2013.09.098",
@@ -4471,7 +4471,7 @@
    "type": "Journal article",
    "doi": "10.1021/sc400330r",
    "url": "https://doi.org/10.1021/sc400330r",
-   "citations": 53,
+   "citations": 54,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4518,7 +4518,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3ta14052k",
    "url": "https://doi.org/10.1039/c3ta14052k",
-   "citations": 925,
+   "citations": 926,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
