@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "count": 289,
  "citation_source": "OpenAlex",
  "items": [
@@ -3627,7 +3627,7 @@
    "type": "Journal article",
    "doi": "10.1007/s12668-017-0496-x",
    "url": "https://doi.org/10.1007/s12668-017-0496-x",
-   "citations": 158,
+   "citations": 159,
    "authors": [
     "Aqib Javaid",
     "Sandra Folarin Oloketuyi",
@@ -4448,7 +4448,7 @@
    "title": "Enhanced thermoelectric performance and ammonia sensing properties of sulfonated polyaniline/graphene thin films",
    "year": 2014,
    "month": null,
-   "venue": "Materials Letters",
+   "venue": null,
    "type": "Journal article",
    "doi": "10.1016/j.matlet.2013.09.098",
    "url": "https://doi.org/10.1016/j.matlet.2013.09.098",
