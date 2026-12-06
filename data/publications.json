@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "count": 289,
  "citation_source": "OpenAlex",
  "items": [
@@ -372,7 +372,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.rechem.2025.102672",
    "url": "https://doi.org/10.1016/j.rechem.2025.102672",
-   "citations": 30,
+   "citations": 31,
    "authors": [
     "Abdul Wafi",
     "Demas Aji",
@@ -449,7 +449,7 @@
    "type": "Journal article",
    "doi": "10.1002/cptc.202400234",
    "url": "https://doi.org/10.1002/cptc.202400234",
-   "citations": 11,
+   "citations": 12,
    "authors": [
     "Ashmalina Rahman",
     "Shaikh Parwaiz",
@@ -1102,7 +1102,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-025-97680-2",
    "url": "https://doi.org/10.1038/s41598-025-97680-2",
-   "citations": 19,
+   "citations": 20,
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
@@ -1279,7 +1279,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mssp.2023.107930",
    "url": "https://doi.org/10.1016/j.mssp.2023.107930",
-   "citations": 49,
+   "citations": 50,
    "authors": [
     "Ashmalina Rahman",
     "James R. Jennings",
@@ -1348,7 +1348,7 @@
    "type": "Journal article",
    "doi": "10.1080/10408436.2023.2272963",
    "url": "https://doi.org/10.1080/10408436.2023.2272963",
-   "citations": 118,
+   "citations": 119,
    "authors": [
     "Khadijat Olabisi Abdulwahab",
     "Mohammad Mansoob Khan",
@@ -1543,7 +1543,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jece.2024.113175",
    "url": "https://doi.org/10.1016/j.jece.2024.113175",
-   "citations": 48,
+   "citations": 49,
    "authors": [
     "Shaikh Parwaiz",
     "Mohammad Mansoob Khan"
@@ -1576,7 +1576,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.plaphy.2024.108674",
    "url": "https://doi.org/10.1016/j.plaphy.2024.108674",
-   "citations": 194,
+   "citations": 195,
    "authors": [
     "Bisma Hilal",
     "Mohammad Mansoob Khan",
@@ -2630,7 +2630,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02733-9",
    "url": "https://doi.org/10.1007/s00449-022-02733-9",
-   "citations": 219,
+   "citations": 220,
    "authors": [
     "Vinda Puspasari",
     "Aga Ridhova",
@@ -2937,7 +2937,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mssp.2021.105761",
    "url": "https://doi.org/10.1016/j.mssp.2021.105761",
-   "citations": 62,
+   "citations": 63,
    "authors": [
     "Ashmalina Rahman",
     "Mohammad Hilni Harunsani",
@@ -3627,7 +3627,7 @@
    "type": "Journal article",
    "doi": "10.1007/s12668-017-0496-x",
    "url": "https://doi.org/10.1007/s12668-017-0496-x",
-   "citations": 160,
+   "citations": 161,
    "authors": [
     "Aqib Javaid",
     "Sandra Folarin Oloketuyi",
@@ -4436,7 +4436,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.08.002",
    "url": "https://doi.org/10.1016/j.jiec.2013.08.002",
-   "citations": 285,
+   "citations": 286,
    "authors": [
     "Mohammad Mansoob Khan",
     "Jintae Lee",
@@ -4448,7 +4448,7 @@
    "title": "Enhanced thermoelectric performance and ammonia sensing properties of sulfonated polyaniline/graphene thin films",
    "year": 2014,
    "month": null,
-   "venue": null,
+   "venue": "Materials Letters",
    "type": "Journal article",
    "doi": "10.1016/j.matlet.2013.09.098",
    "url": "https://doi.org/10.1016/j.matlet.2013.09.098",
