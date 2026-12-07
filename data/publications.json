@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "count": 289,
  "citation_source": "OpenAlex",
  "items": [
@@ -306,7 +306,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.toxlet.2025.111769",
    "url": "https://doi.org/10.1016/j.toxlet.2025.111769",
-   "citations": 37,
+   "citations": 38,
    "authors": [
     "Mohd Fazal Ur Rehman",
     "Mohammad Muaz Khan",
@@ -484,7 +484,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mssp.2024.109099",
    "url": "https://doi.org/10.1016/j.mssp.2024.109099",
-   "citations": 13,
+   "citations": 14,
    "authors": [
     "Shaikh Parwaiz",
     "Youngku Sohn",
@@ -1201,7 +1201,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.colsurfa.2024.133362",
    "url": "https://doi.org/10.1016/j.colsurfa.2024.133362",
-   "citations": 24,
+   "citations": 25,
    "authors": [
     "Abdelkader Nebatti Ech‐Chergui",
     "Farid Bennabi",
@@ -1930,7 +1930,7 @@
    "type": "Other",
    "doi": "10.2139/ssrn.4549141",
    "url": "https://doi.org/10.2139/ssrn.4549141",
-   "citations": 24,
+   "citations": 25,
    "authors": [
     "Abdelkader Nebatti Ech‐Chergui",
     "Farid Bennabi",
@@ -2076,7 +2076,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-023-02878-1",
    "url": "https://doi.org/10.1007/s00449-023-02878-1",
-   "citations": 16,
+   "citations": 15,
    "authors": [
     "Mohammad Mansoob Khan",
     "Shaidatul Najihah Matussin",
@@ -2398,7 +2398,7 @@
    "type": "Journal article",
    "doi": "10.1080/10408436.2021.1935713",
    "url": "https://doi.org/10.1080/10408436.2021.1935713",
-   "citations": 82,
+   "citations": 83,
    "authors": [
     "Fahad Saleem Ahmed Khan",
     "Nabisab Mujawar Mubarak",
@@ -2557,7 +2557,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-323-91611-0.00006-2",
    "url": "https://doi.org/10.1016/b978-0-323-91611-0.00006-2",
-   "citations": 7,
+   "citations": 8,
    "authors": [
     "Manahil Bakhtiar",
     "Farman Ali",
@@ -2630,7 +2630,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02733-9",
    "url": "https://doi.org/10.1007/s00449-022-02733-9",
-   "citations": 220,
+   "citations": 221,
    "authors": [
     "Vinda Puspasari",
     "Aga Ridhova",
@@ -2956,7 +2956,7 @@
    "type": "Journal article",
    "doi": "10.1149/1945-7111/abf263",
    "url": "https://doi.org/10.1149/1945-7111/abf263",
-   "citations": 12,
+   "citations": 13,
    "authors": [
     "K. Sanjeev Kumar",
     "M. Charles Arockiaraj",
@@ -3262,7 +3262,7 @@
    "type": "Journal article",
    "doi": "10.1021/acssuschemeng.9b06398",
    "url": "https://doi.org/10.1021/acssuschemeng.9b06398",
-   "citations": 205,
+   "citations": 206,
    "authors": [
     "Shaidatul Najihah Matussin",
     "Mohammad Hilni Harunsani",
@@ -3279,7 +3279,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-020-02330-8",
    "url": "https://doi.org/10.1007/s00449-020-02330-8",
-   "citations": 103,
+   "citations": 102,
    "authors": [
     "Azhar Ullah Khan",
     "M. Rizwan Khan",
@@ -3627,7 +3627,7 @@
    "type": "Journal article",
    "doi": "10.1007/s12668-017-0496-x",
    "url": "https://doi.org/10.1007/s12668-017-0496-x",
-   "citations": 161,
+   "citations": 162,
    "authors": [
     "Aqib Javaid",
     "Sandra Folarin Oloketuyi",
@@ -3720,7 +3720,7 @@
    "type": "Book",
    "doi": "10.1016/c2016-0-01006-9",
    "url": "https://doi.org/10.1016/c2016-0-01006-9",
-   "citations": 16,
+   "citations": 17,
    "authors": [],
    "oa": false
   },
@@ -4058,7 +4058,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jscs.2015.06.004",
    "url": "https://doi.org/10.1016/j.jscs.2015.06.004",
-   "citations": 122,
+   "citations": 123,
    "authors": [
     "Mohd Omaish Ansari",
     "Mohammad Mansoob Khan",
@@ -4324,7 +4324,7 @@
    "type": "Journal article",
    "doi": "doi: 10.1021/am500488e",
    "url": "https://doi.org/doi: 10.1021/am500488e",
-   "citations": 96,
+   "citations": 97,
    "authors": [
     "Mohd Omaish Ansari",
     "Mohammad Mansoob Khan",
