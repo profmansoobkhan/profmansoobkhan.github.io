@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07",
- "updated_utc": "2026-12-07T14:57Z",
+ "updated": "2026-12-08",
+ "updated_utc": "2026-12-08T07:07Z",
  "primary": {
   "source": "Google Scholar",
   "citations": 21064,
   "h_index": 72,
   "i10_index": 193,
-  "as_of": "2026-12-07"
+  "as_of": "2026-12-08"
  },
  "publications": 289,
  "publications_by_type": {
@@ -101,7 +101,7 @@
   ],
   "as_of": "2026-12-07",
   "url": "https://openalex.org/A5036505076",
-  "checked": "2026-12-07"
+  "checked": "2026-12-08"
  },
  "scholar": {
   "citations": 21064,
@@ -166,7 +166,7 @@
    }
   ],
   "via": "Google Scholar",
-  "as_of": "2026-12-07"
+  "as_of": "2026-12-08"
  },
  "by_year": [
   {
