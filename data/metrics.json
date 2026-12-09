@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "updated_utc": "2026-12-08T15:21Z",
+ "updated": "2026-12-09",
+ "updated_utc": "2026-12-09T05:47Z",
  "primary": {
   "source": "Google Scholar",
   "citations": 21064,
@@ -8,9 +8,9 @@
   "i10_index": 193,
   "as_of": "2026-12-08"
  },
- "publications": 289,
+ "publications": 290,
  "publications_by_type": {
-  "Journal article": 222,
+  "Journal article": 223,
   "Book chapter": 53,
   "Book": 11,
   "Other": 2,
@@ -18,7 +18,7 @@
  },
  "books": 6,
  "openalex": {
-  "citations": 19306,
+  "citations": 19295,
   "h_index": 72,
   "i10_index": 183,
   "indexed_works": 305,
@@ -50,7 +50,7 @@
    },
    {
     "year": 2017,
-    "citations": 1127,
+    "citations": 1130,
     "works": 8
    },
    {
@@ -60,48 +60,48 @@
    },
    {
     "year": 2019,
-    "citations": 1492,
+    "citations": 1493,
     "works": 7
    },
    {
     "year": 2020,
-    "citations": 1557,
+    "citations": 1553,
     "works": 12
    },
    {
     "year": 2021,
-    "citations": 1802,
+    "citations": 1796,
     "works": 22
    },
    {
     "year": 2022,
-    "citations": 1734,
+    "citations": 1731,
     "works": 24
    },
    {
     "year": 2023,
-    "citations": 1895,
+    "citations": 1893,
     "works": 32
    },
    {
     "year": 2024,
-    "citations": 2228,
+    "citations": 2223,
     "works": 33
    },
    {
     "year": 2025,
-    "citations": 2227,
+    "citations": 2226,
     "works": 55
    },
    {
     "year": 2026,
-    "citations": 2023,
+    "citations": 2029,
     "works": 13
    }
   ],
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "url": "https://openalex.org/A5036505076",
-  "checked": "2026-12-08"
+  "checked": "2026-12-09"
  },
  "scholar": {
   "citations": 21064,

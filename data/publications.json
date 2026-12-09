@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "count": 289,
+ "updated": "2026-12-09",
+ "count": 290,
  "citation_source": "OpenAlex",
  "items": [
   {
@@ -46,6 +46,24 @@
     "Shaikh Parwaiz",
     "James R. Jennings",
     "Mohammad Hilni Harunsani",
+    "Mohammad Mansoob Khan"
+   ],
+   "oa": false
+  },
+  {
+   "title": "Nanoplastics in human systems: physicochemical determinants, bioaccumulation, toxicological mechanisms, and detection frontiers",
+   "year": 2026,
+   "month": 11,
+   "venue": "Toxicological & Environmental Chemistry",
+   "type": "Journal article",
+   "doi": "10.1080/02772248.2026.2771297",
+   "url": "https://doi.org/10.1080/02772248.2026.2771297",
+   "citations": 0,
+   "authors": [
+    "Sayyed Darakhshan Suhail",
+    "Arshad Kamal",
+    "Mohammad Muaz Khan",
+    "Mohd Fazal Ur Rehman",
     "Mohammad Mansoob Khan"
    ],
    "oa": false
@@ -1695,7 +1713,7 @@
    "type": "Journal article",
    "doi": "10.1007/s10854-023-10435-5",
    "url": "https://doi.org/10.1007/s10854-023-10435-5",
-   "citations": 78,
+   "citations": 79,
    "authors": [
     "Yarub Al-Douri",
     "Mohammad Mansoob Khan",
@@ -2369,7 +2387,7 @@
    "type": "Journal article",
    "doi": "10.3390/catal12111338",
    "url": "https://doi.org/10.3390/catal12111338",
-   "citations": 45,
+   "citations": 44,
    "authors": [
     "Mohammad Mansoob Khan",
     "Ashmalina Rahman"
