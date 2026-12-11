@@ -560,7 +560,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-443-28913-2.00023-x",
    "url": "https://doi.org/10.1016/b978-0-443-28913-2.00023-x",
-   "citations": 4,
+   "citations": 3,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -1481,7 +1481,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-024-66100-2",
    "url": "https://doi.org/10.1038/s41598-024-66100-2",
-   "citations": 10,
+   "citations": 11,
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
@@ -2178,7 +2178,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.2c07058",
    "url": "https://doi.org/10.1021/acsomega.2c07058",
-   "citations": 104,
+   "citations": 105,
    "authors": [
     "Shaidatul Najihah Matussin",
     "Fazlurrahman Khan",
@@ -2456,7 +2456,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-021-02656-x",
    "url": "https://doi.org/10.1007/s00449-021-02656-x",
-   "citations": 25,
+   "citations": 26,
    "authors": [
     "Siti Najihah Naidi",
     "Fazlurrahman Khan",
@@ -2511,7 +2511,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.2c01314",
    "url": "https://doi.org/10.1021/acsomega.2c01314",
-   "citations": 155,
+   "citations": 156,
    "authors": [
     "Ashmalina Rahman",
     "James R. Jennings",
@@ -2559,7 +2559,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02713-z",
    "url": "https://doi.org/10.1007/s00449-022-02713-z",
-   "citations": 27,
+   "citations": 28,
    "authors": [
     "Mohammad Mansoob Khan",
     "Shaidatul Najihah Matussin",
@@ -2648,7 +2648,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02733-9",
    "url": "https://doi.org/10.1007/s00449-022-02733-9",
-   "citations": 221,
+   "citations": 223,
    "authors": [
     "Vinda Puspasari",
     "Aga Ridhova",
@@ -3024,7 +3024,7 @@
    "type": "Journal article",
    "doi": "10.1080/08927014.2021.1948538",
    "url": "https://doi.org/10.1080/08927014.2021.1948538",
-   "citations": 46,
+   "citations": 47,
    "authors": [
     "Fazlurrahman Khan",
     "Nilushi Indika Bamunuarachchi",
@@ -3079,7 +3079,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jece.2020.104725",
    "url": "https://doi.org/10.1016/j.jece.2020.104725",
-   "citations": 313,
+   "citations": 312,
    "authors": [
     "Munir Ahmad",
     "Wajid Ur Rehman",
@@ -3211,7 +3211,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.ceramint.2020.03.250",
    "url": "https://doi.org/10.1016/j.ceramint.2020.03.250",
-   "citations": 70,
+   "citations": 68,
    "authors": [
     "Mehmet D. Çalişir",
     "Melike Güngör",
@@ -3464,7 +3464,7 @@
    "type": "Journal article",
    "doi": "10.1007/s12668-019-00616-0",
    "url": "https://doi.org/10.1007/s12668-019-00616-0",
-   "citations": 59,
+   "citations": 58,
    "authors": [
     "Mohammad Mansoob Khan",
     "Nurin Hayatus Saadah",
@@ -3678,7 +3678,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsanm.8b00548",
    "url": "https://doi.org/10.1021/acsanm.8b00548",
-   "citations": 185,
+   "citations": 186,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Thi Hiep Han",
@@ -3825,7 +3825,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-017-06139-6",
    "url": "https://doi.org/10.1038/s41598-017-06139-6",
-   "citations": 325,
+   "citations": 324,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -3887,7 +3887,7 @@
    "type": "Journal article",
    "doi": "10.1038/srep31641",
    "url": "https://doi.org/10.1038/srep31641",
-   "citations": 635,
+   "citations": 631,
    "authors": [
     "Saravanan Rajendran",
     "Mohammad Mansoob Khan",
@@ -3956,7 +3956,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.molliq.2016.06.074",
    "url": "https://doi.org/10.1016/j.molliq.2016.06.074",
-   "citations": 702,
+   "citations": 701,
    "authors": [
     "R. Saravanan",
     "Elisban Juani Sacari Sacari",
@@ -3991,7 +3991,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5nj03478g",
    "url": "https://doi.org/10.1039/c5nj03478g",
-   "citations": 764,
+   "citations": 762,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4147,7 +4147,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5nj00556f",
    "url": "https://doi.org/10.1039/c5nj00556f",
-   "citations": 113,
+   "citations": 112,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4197,7 +4197,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jcis.2015.04.035",
    "url": "https://doi.org/10.1016/j.jcis.2015.04.035",
-   "citations": 652,
+   "citations": 650,
    "authors": [
     "R. Saravanan",
     "Mohammad Mansoob Khan",
@@ -4323,7 +4323,7 @@
    "type": "Journal article",
    "doi": "10.1021/ie500986n",
    "url": "https://doi.org/10.1021/ie500986n",
-   "citations": 397,
+   "citations": 396,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4536,7 +4536,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3ta14052k",
    "url": "https://doi.org/10.1039/c3ta14052k",
-   "citations": 928,
+   "citations": 929,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4568,7 +4568,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.08.006",
    "url": "https://doi.org/10.1016/j.jiec.2013.08.006",
-   "citations": 129,
+   "citations": 130,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4616,7 +4616,7 @@
    "type": "Journal article",
    "doi": "10.1021/jp410063p",
    "url": "https://doi.org/10.1021/jp410063p",
-   "citations": 449,
+   "citations": 447,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
