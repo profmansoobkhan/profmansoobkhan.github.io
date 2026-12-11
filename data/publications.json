@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "count": 290,
  "citation_source": "OpenAlex",
  "items": [
@@ -4093,7 +4093,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.solmat.2015.05.029",
    "url": "https://doi.org/10.1016/j.solmat.2015.05.029",
-   "citations": 154,
+   "citations": 153,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4110,7 +4110,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.molliq.2015.05.040",
    "url": "https://doi.org/10.1016/j.molliq.2015.05.040",
-   "citations": 187,
+   "citations": 186,
    "authors": [
     "R. Saravanan",
     "Francisco J. Gracia",
@@ -4181,7 +4181,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jscs.2015.04.003",
    "url": "https://doi.org/10.1016/j.jscs.2015.04.003",
-   "citations": 761,
+   "citations": 760,
    "authors": [
     "Mohammad Mansoob Khan",
     "Syed Farooq Adil",
@@ -4398,7 +4398,7 @@
    "type": "Journal article",
    "doi": "10.1039/c4ra00861h",
    "url": "https://doi.org/10.1039/c4ra00861h",
-   "citations": 374,
+   "citations": 373,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4597,7 +4597,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3nr02678g",
    "url": "https://doi.org/10.1039/c3nr02678g",
-   "citations": 651,
+   "citations": 650,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
