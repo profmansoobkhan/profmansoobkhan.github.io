@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "count": 290,
  "citation_source": "OpenAlex",
  "items": [
@@ -170,7 +170,7 @@
    "type": "Journal article",
    "doi": "10.1080/10408436.2025.2509646",
    "url": "https://doi.org/10.1080/10408436.2025.2509646",
-   "citations": 21,
+   "citations": 22,
    "authors": [
     "Shaikh Parwaiz",
     "James R. Jennings",
@@ -1244,7 +1244,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.diamond.2024.110912",
    "url": "https://doi.org/10.1016/j.diamond.2024.110912",
-   "citations": 12,
+   "citations": 13,
    "authors": [
     "Khalid Siraj",
     "James Simon Aballa",
@@ -1348,7 +1348,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mtcomm.2024.109556",
    "url": "https://doi.org/10.1016/j.mtcomm.2024.109556",
-   "citations": 32,
+   "citations": 33,
    "authors": [
     "Asfandyar Khan",
     "Zsolt Valicsek",
@@ -1594,7 +1594,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.plaphy.2024.108674",
    "url": "https://doi.org/10.1016/j.plaphy.2024.108674",
-   "citations": 195,
+   "citations": 196,
    "authors": [
     "Bisma Hilal",
     "Mohammad Mansoob Khan",
@@ -1713,7 +1713,7 @@
    "type": "Journal article",
    "doi": "10.1007/s10854-023-10435-5",
    "url": "https://doi.org/10.1007/s10854-023-10435-5",
-   "citations": 80,
+   "citations": 81,
    "authors": [
     "Yarub Al-Douri",
     "Mohammad Mansoob Khan",
@@ -2110,7 +2110,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-023-02919-9",
    "url": "https://doi.org/10.1007/s00449-023-02919-9",
-   "citations": 12,
+   "citations": 13,
    "authors": [
     "Shaikh Parwaiz",
     "Mohammad Mansoob Khan"
@@ -2511,7 +2511,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.2c01314",
    "url": "https://doi.org/10.1021/acsomega.2c01314",
-   "citations": 156,
+   "citations": 157,
    "authors": [
     "Ashmalina Rahman",
     "James R. Jennings",
@@ -3448,7 +3448,7 @@
    "type": "Journal article",
    "doi": "10.1166/mex.2019.1495",
    "url": "https://doi.org/10.1166/mex.2019.1495",
-   "citations": 77,
+   "citations": 78,
    "authors": [
     "Shaikh Parwaiz",
     "Mohammad Mansoob Khan",
@@ -3483,7 +3483,7 @@
    "type": "Journal article",
    "doi": "10.1021/acs.jcim.8b00612",
    "url": "https://doi.org/10.1021/acs.jcim.8b00612",
-   "citations": 49,
+   "citations": 50,
    "authors": [
     "Shaikh Parwaiz",
     "Owais Ahmed Malik",
@@ -3576,7 +3576,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-017-1846-3",
    "url": "https://doi.org/10.1007/s00449-017-1846-3",
-   "citations": 229,
+   "citations": 228,
    "authors": [
     "Azhar Ullah Khan",
     "Nazia Malik",
@@ -3696,7 +3696,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jphotochem.2017.12.011",
    "url": "https://doi.org/10.1016/j.jphotochem.2017.12.011",
-   "citations": 101,
+   "citations": 102,
    "authors": [
     "R. Saravanan",
     "Shilpi Agarwal",
@@ -3887,7 +3887,7 @@
    "type": "Journal article",
    "doi": "10.1038/srep31641",
    "url": "https://doi.org/10.1038/srep31641",
-   "citations": 631,
+   "citations": 632,
    "authors": [
     "Saravanan Rajendran",
     "Mohammad Mansoob Khan",
@@ -3991,7 +3991,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5nj03478g",
    "url": "https://doi.org/10.1039/c5nj03478g",
-   "citations": 762,
+   "citations": 763,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4181,7 +4181,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jscs.2015.04.003",
    "url": "https://doi.org/10.1016/j.jscs.2015.04.003",
-   "citations": 760,
+   "citations": 761,
    "authors": [
     "Mohammad Mansoob Khan",
     "Syed Farooq Adil",
@@ -4323,7 +4323,7 @@
    "type": "Journal article",
    "doi": "10.1021/ie500986n",
    "url": "https://doi.org/10.1021/ie500986n",
-   "citations": 396,
+   "citations": 397,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4536,7 +4536,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3ta14052k",
    "url": "https://doi.org/10.1039/c3ta14052k",
-   "citations": 929,
+   "citations": 930,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4597,7 +4597,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3nr02678g",
    "url": "https://doi.org/10.1039/c3nr02678g",
-   "citations": 650,
+   "citations": 651,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
