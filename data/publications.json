@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "count": 290,
  "citation_source": "OpenAlex",
  "items": [
@@ -1594,7 +1594,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.plaphy.2024.108674",
    "url": "https://doi.org/10.1016/j.plaphy.2024.108674",
-   "citations": 196,
+   "citations": 197,
    "authors": [
     "Bisma Hilal",
     "Mohammad Mansoob Khan",
@@ -1973,7 +1973,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mssp.2023.107547",
    "url": "https://doi.org/10.1016/j.mssp.2023.107547",
-   "citations": 58,
+   "citations": 59,
    "authors": [
     "Asyiqin Zulkiflee",
     "Mohammad Mansoob Khan",
@@ -2699,7 +2699,7 @@
    "type": "Journal article",
    "doi": "10.1080/10408436.2021.1989665",
    "url": "https://doi.org/10.1080/10408436.2021.1989665",
-   "citations": 9,
+   "citations": 10,
    "authors": [
     "Yarub Al-Douri",
     "Mohammad Mansoob Khan",
@@ -2905,7 +2905,7 @@
    "type": "Book",
    "doi": "10.1016/c2019-0-01819-5",
    "url": "https://doi.org/10.1016/c2019-0-01819-5",
-   "citations": 69,
+   "citations": 70,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -4679,7 +4679,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.msec.2013.07.028",
    "url": "https://doi.org/10.1016/j.msec.2013.07.028",
-   "citations": 80,
+   "citations": 81,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
