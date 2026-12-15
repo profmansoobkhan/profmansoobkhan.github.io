@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "count": 290,
  "citation_source": "OpenAlex",
  "items": [
@@ -882,7 +882,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-443-28913-2.00020-4",
    "url": "https://doi.org/10.1016/b978-0-443-28913-2.00020-4",
-   "citations": 6,
+   "citations": 7,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -1366,7 +1366,7 @@
    "type": "Journal article",
    "doi": "10.1080/10408436.2023.2272963",
    "url": "https://doi.org/10.1080/10408436.2023.2272963",
-   "citations": 120,
+   "citations": 122,
    "authors": [
     "Khadijat Olabisi Abdulwahab",
     "Mohammad Mansoob Khan",
@@ -1481,7 +1481,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-024-66100-2",
    "url": "https://doi.org/10.1038/s41598-024-66100-2",
-   "citations": 11,
+   "citations": 12,
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
@@ -1594,7 +1594,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.plaphy.2024.108674",
    "url": "https://doi.org/10.1016/j.plaphy.2024.108674",
-   "citations": 197,
+   "citations": 198,
    "authors": [
     "Bisma Hilal",
     "Mohammad Mansoob Khan",
@@ -1989,7 +1989,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jre.2022.09.003",
    "url": "https://doi.org/10.1016/j.jre.2022.09.003",
-   "citations": 215,
+   "citations": 216,
    "authors": [
     "Shaidatul Najihah Matussin",
     "Mohammad Hilni Harunsani",
@@ -2511,7 +2511,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.2c01314",
    "url": "https://doi.org/10.1021/acsomega.2c01314",
-   "citations": 157,
+   "citations": 156,
    "authors": [
     "Ashmalina Rahman",
     "James R. Jennings",
@@ -2648,7 +2648,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02733-9",
    "url": "https://doi.org/10.1007/s00449-022-02733-9",
-   "citations": 223,
+   "citations": 224,
    "authors": [
     "Vinda Puspasari",
     "Aga Ridhova",
@@ -2986,7 +2986,7 @@
     "Mohammad Mansoob Khan",
     "Krishnan Giribabu"
    ],
-   "oa": true
+   "oa": false
   },
   {
    "title": "Preface",
@@ -3211,7 +3211,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.ceramint.2020.03.250",
    "url": "https://doi.org/10.1016/j.ceramint.2020.03.250",
-   "citations": 68,
+   "citations": 69,
    "authors": [
     "Mehmet D. Çalişir",
     "Melike Güngör",
@@ -4466,7 +4466,7 @@
    "title": "Enhanced thermoelectric performance and ammonia sensing properties of sulfonated polyaniline/graphene thin films",
    "year": 2014,
    "month": null,
-   "venue": "Materials Letters",
+   "venue": null,
    "type": "Journal article",
    "doi": "10.1016/j.matlet.2013.09.098",
    "url": "https://doi.org/10.1016/j.matlet.2013.09.098",
@@ -4503,7 +4503,7 @@
    "title": "Optimization of positively charged gold nanoparticles synthesized using a stainless-steel mesh and its application for colorimetric hydrogen peroxide detection",
    "year": 2014,
    "month": null,
-   "venue": "Journal of Industrial and Engineering Chemistry",
+   "venue": null,
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.09.023",
    "url": "https://doi.org/10.1016/j.jiec.2013.09.023",
