@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15",
- "updated_utc": "2026-12-15T15:25Z",
+ "updated": "2026-12-16",
+ "updated_utc": "2026-12-16T00:10Z",
  "primary": {
   "source": "Google Scholar",
-  "citations": 21064,
+  "citations": 21127,
   "h_index": 72,
   "i10_index": 193,
-  "as_of": "2026-12-08"
+  "as_of": "2026-12-16"
  },
  "publications": 290,
  "publications_by_type": {
@@ -101,10 +101,10 @@
   ],
   "as_of": "2026-12-15",
   "url": "https://openalex.org/A5036505076",
-  "checked": "2026-12-15"
+  "checked": "2026-12-16"
  },
  "scholar": {
-  "citations": 21064,
+  "citations": 21127,
   "h_index": 72,
   "i10_index": 193,
   "by_year": [
@@ -118,7 +118,7 @@
    },
    {
     "year": 2015,
-    "citations": 502
+    "citations": 501
    },
    {
     "year": 2016,
@@ -130,11 +130,11 @@
    },
    {
     "year": 2018,
-    "citations": 1400
+    "citations": 1401
    },
    {
     "year": 2019,
-    "citations": 1655
+    "citations": 1656
    },
    {
     "year": 2020,
@@ -142,31 +142,31 @@
    },
    {
     "year": 2021,
-    "citations": 2021
+    "citations": 2020
    },
    {
     "year": 2022,
-    "citations": 2033
+    "citations": 2037
    },
    {
     "year": 2023,
-    "citations": 2015
+    "citations": 2014
    },
    {
     "year": 2024,
-    "citations": 2397
+    "citations": 2401
    },
    {
     "year": 2025,
-    "citations": 2723
+    "citations": 2626
    },
    {
     "year": 2026,
-    "citations": 2330
+    "citations": 2475
    }
   ],
   "via": "Google Scholar",
-  "as_of": "2026-12-08"
+  "as_of": "2026-12-16"
  },
  "by_year": [
   {
@@ -179,7 +179,7 @@
   },
   {
    "year": 2015,
-   "citations": 502
+   "citations": 501
   },
   {
    "year": 2016,
@@ -191,11 +191,11 @@
   },
   {
    "year": 2018,
-   "citations": 1400
+   "citations": 1401
   },
   {
    "year": 2019,
-   "citations": 1655
+   "citations": 1656
   },
   {
    "year": 2020,
@@ -203,27 +203,27 @@
   },
   {
    "year": 2021,
-   "citations": 2021
+   "citations": 2020
   },
   {
    "year": 2022,
-   "citations": 2033
+   "citations": 2037
   },
   {
    "year": 2023,
-   "citations": 2015
+   "citations": 2014
   },
   {
    "year": 2024,
-   "citations": 2397
+   "citations": 2401
   },
   {
    "year": 2025,
-   "citations": 2723
+   "citations": 2626
   },
   {
    "year": 2026,
-   "citations": 2330
+   "citations": 2475
   }
  ],
  "by_year_source": "Google Scholar"
