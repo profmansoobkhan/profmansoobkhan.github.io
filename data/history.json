@@ -352,11 +352,15 @@
    "date": "2026-12-18",
    "publications": 290,
    "openalex": {
-    "citations": 19373,
+    "citations": 19376,
     "h_index": 72,
     "i10_index": 184
    },
-   "scholar": null
+   "scholar": {
+    "citations": 21128,
+    "h_index": 72,
+    "i10_index": 193
+   }
   }
  ]
 }

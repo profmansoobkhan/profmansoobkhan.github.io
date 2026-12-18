@@ -1,12 +1,12 @@
 {
  "updated": "2026-12-18",
- "updated_utc": "2026-12-18T00:36Z",
+ "updated_utc": "2026-12-18T10:27Z",
  "primary": {
   "source": "Google Scholar",
-  "citations": 21127,
+  "citations": 21128,
   "h_index": 72,
   "i10_index": 193,
-  "as_of": "2026-12-16"
+  "as_of": "2026-12-18"
  },
  "publications": 290,
  "publications_by_type": {
@@ -18,7 +18,7 @@
  },
  "books": 6,
  "openalex": {
-  "citations": 19373,
+  "citations": 19376,
   "h_index": 72,
   "i10_index": 184,
   "indexed_works": 306,
@@ -95,16 +95,16 @@
    },
    {
     "year": 2026,
-    "citations": 2098,
+    "citations": 2101,
     "works": 14
    }
   ],
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "url": "https://openalex.org/A5036505076",
   "checked": "2026-12-18"
  },
  "scholar": {
-  "citations": 21127,
+  "citations": 21128,
   "h_index": 72,
   "i10_index": 193,
   "by_year": [
@@ -130,7 +130,7 @@
    },
    {
     "year": 2018,
-    "citations": 1401
+    "citations": 1400
    },
    {
     "year": 2019,
@@ -158,7 +158,7 @@
    },
    {
     "year": 2025,
-    "citations": 2626
+    "citations": 2627
    },
    {
     "year": 2026,
@@ -166,7 +166,7 @@
    }
   ],
   "via": "Google Scholar",
-  "as_of": "2026-12-16"
+  "as_of": "2026-12-18"
  },
  "by_year": [
   {
@@ -191,7 +191,7 @@
   },
   {
    "year": 2018,
-   "citations": 1401
+   "citations": 1400
   },
   {
    "year": 2019,
@@ -219,7 +219,7 @@
   },
   {
    "year": 2025,
-   "citations": 2626
+   "citations": 2627
   },
   {
    "year": 2026,
