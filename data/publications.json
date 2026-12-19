@@ -2361,7 +2361,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-12-823018-3.00019-1",
    "url": "https://doi.org/10.1016/b978-0-12-823018-3.00019-1",
-   "citations": 8,
+   "citations": 9,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -2511,7 +2511,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.2c01314",
    "url": "https://doi.org/10.1021/acsomega.2c01314",
-   "citations": 157,
+   "citations": 159,
    "authors": [
     "Ashmalina Rahman",
     "James Robert Jennings",
@@ -2559,7 +2559,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02713-z",
    "url": "https://doi.org/10.1007/s00449-022-02713-z",
-   "citations": 28,
+   "citations": 29,
    "authors": [
     "Mohammad Mansoob Khan",
     "Shaidatul Najihah Matussin",
@@ -3280,7 +3280,7 @@
    "type": "Journal article",
    "doi": "10.1021/acssuschemeng.9b06398",
    "url": "https://doi.org/10.1021/acssuschemeng.9b06398",
-   "citations": 206,
+   "citations": 207,
    "authors": [
     "Shaidatul Najihah Matussin",
     "Mohammad Hilni Harunsani",
@@ -3297,7 +3297,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-020-02330-8",
    "url": "https://doi.org/10.1007/s00449-020-02330-8",
-   "citations": 102,
+   "citations": 104,
    "authors": [
     "Azhar Ullah Khan",
     "M. Rizwan Khan",
@@ -3396,7 +3396,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-018-2012-2",
    "url": "https://doi.org/10.1007/s00449-018-2012-2",
-   "citations": 128,
+   "citations": 129,
    "authors": [
     "Azhar Ullah Khan",
     "M. Rizwan Khan",
@@ -3532,7 +3532,7 @@
    "type": "Journal article",
    "doi": "10.1007/s12668-018-0503-x",
    "url": "https://doi.org/10.1007/s12668-018-0503-x",
-   "citations": 14,
+   "citations": 15,
    "authors": [
     "Mohammad Mansoob Khan",
     "Moo Hwan Cho"
@@ -3576,7 +3576,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-017-1846-3",
    "url": "https://doi.org/10.1007/s00449-017-1846-3",
-   "citations": 229,
+   "citations": 230,
    "authors": [
     "Azhar Ullah Khan",
     "Nazia Malik",
@@ -3594,7 +3594,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-018-19617-2",
    "url": "https://doi.org/10.1038/s41598-018-19617-2",
-   "citations": 153,
+   "citations": 154,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -3825,7 +3825,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-017-06139-6",
    "url": "https://doi.org/10.1038/s41598-017-06139-6",
-   "citations": 327,
+   "citations": 331,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -3841,7 +3841,7 @@
    "type": "Journal article",
    "doi": "10.1021/acs.jpcc.7b06846",
    "url": "https://doi.org/10.1021/acs.jpcc.7b06846",
-   "citations": 121,
+   "citations": 122,
    "authors": [
     "Shaikh Parwaiz",
     "Kousik Bhunia",
@@ -3887,7 +3887,7 @@
    "type": "Journal article",
    "doi": "10.1038/srep31641",
    "url": "https://doi.org/10.1038/srep31641",
-   "citations": 632,
+   "citations": 633,
    "authors": [
     "Saravanan Rajendran",
     "Mohammad Mansoob Khan",
@@ -3906,7 +3906,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jallcom.2016.03.070",
    "url": "https://doi.org/10.1016/j.jallcom.2016.03.070",
-   "citations": 119,
+   "citations": 120,
    "authors": [
     "Young In Choi",
     "Seungwon Lee",
@@ -3926,7 +3926,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jcis.2016.07.070",
    "url": "https://doi.org/10.1016/j.jcis.2016.07.070",
-   "citations": 178,
+   "citations": 179,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -3975,7 +3975,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5ra24575c",
    "url": "https://doi.org/10.1039/c5ra24575c",
-   "citations": 137,
+   "citations": 138,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -3991,7 +3991,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5nj03478g",
    "url": "https://doi.org/10.1039/c5nj03478g",
-   "citations": 765,
+   "citations": 766,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4043,7 +4043,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5nj01320h",
    "url": "https://doi.org/10.1039/c5nj01320h",
-   "citations": 148,
+   "citations": 149,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -4093,7 +4093,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.solmat.2015.05.029",
    "url": "https://doi.org/10.1016/j.solmat.2015.05.029",
-   "citations": 153,
+   "citations": 154,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4181,7 +4181,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jscs.2015.04.003",
    "url": "https://doi.org/10.1016/j.jscs.2015.04.003",
-   "citations": 761,
+   "citations": 766,
    "authors": [
     "Mohammad Mansoob Khan",
     "Syed Farooq Adil",
@@ -4197,7 +4197,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jcis.2015.04.035",
    "url": "https://doi.org/10.1016/j.jcis.2015.04.035",
-   "citations": 650,
+   "citations": 654,
    "authors": [
     "R. Saravanan",
     "Mohammad Mansoob Khan",
@@ -4237,7 +4237,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5ra01864a",
    "url": "https://doi.org/10.1039/c5ra01864a",
-   "citations": 89,
+   "citations": 90,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -4253,7 +4253,7 @@
    "type": "Journal article",
    "doi": "10.1039/c4nj02245a",
    "url": "https://doi.org/10.1039/c4nj02245a",
-   "citations": 111,
+   "citations": 112,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4323,7 +4323,7 @@
    "type": "Journal article",
    "doi": "10.1021/ie500986n",
    "url": "https://doi.org/10.1021/ie500986n",
-   "citations": 398,
+   "citations": 400,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4342,7 +4342,7 @@
    "type": "Journal article",
    "doi": "doi: 10.1021/am500488e",
    "url": "https://doi.org/doi: 10.1021/am500488e",
-   "citations": 97,
+   "citations": 98,
    "authors": [
     "Mohd Omaish Ansari",
     "Mohammad Mansoob Khan",
@@ -4436,7 +4436,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3nj01488f",
    "url": "https://doi.org/10.1039/c3nj01488f",
-   "citations": 73,
+   "citations": 74,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4536,7 +4536,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3ta14052k",
    "url": "https://doi.org/10.1039/c3ta14052k",
-   "citations": 931,
+   "citations": 935,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4568,7 +4568,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.08.006",
    "url": "https://doi.org/10.1016/j.jiec.2013.08.006",
-   "citations": 130,
+   "citations": 131,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4597,7 +4597,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3nr02678g",
    "url": "https://doi.org/10.1039/c3nr02678g",
-   "citations": 651,
+   "citations": 652,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4616,7 +4616,7 @@
    "type": "Journal article",
    "doi": "10.1021/jp410063p",
    "url": "https://doi.org/10.1021/jp410063p",
-   "citations": 447,
+   "citations": 449,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4634,7 +4634,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.ijhydene.2013.02.080",
    "url": "https://doi.org/10.1016/j.ijhydene.2013.02.080",
-   "citations": 83,
+   "citations": 84,
    "authors": [
     "Mohammad Mansoob Khan",
     "Jintae Lee",
@@ -4847,7 +4847,7 @@
    "type": "Journal article",
    "doi": "10.1081/sim-120037515",
    "url": "https://doi.org/10.1081/sim-120037515",
-   "citations": 8,
+   "citations": 13,
    "authors": [
     "Zafar A. Siddiqi",
     "Mohammad Mansoob Khan"
