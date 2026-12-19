@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "count": 290,
  "citation_source": "OpenAlex",
  "items": [
@@ -44,7 +44,7 @@
    "citations": 3,
    "authors": [
     "Shaikh Parwaiz",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Mohammad Hilni Harunsani",
     "Mohammad Mansoob Khan"
    ],
@@ -101,7 +101,7 @@
     "Shaikh Parwaiz",
     "Fazlurrahman Khan",
     "Min-Ung Kim",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Mohammad Hilni Harunsani",
     "Young‐Mog Kim",
     "Mohammad Mansoob Khan"
@@ -173,7 +173,7 @@
    "citations": 22,
    "authors": [
     "Shaikh Parwaiz",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Mohammad Hilni Harunsani",
     "Mohammad Mansoob Khan"
    ],
@@ -260,7 +260,7 @@
     "Oussama Baraka",
     "Farid Bennabi",
     "Youssef Larbah",
-    "M. Ellouze",
+    "Mohamed Ellouze",
     "Meriem Fodil",
     "Mohammad Mansoob Khan"
    ],
@@ -375,7 +375,7 @@
    "authors": [
     "Shaikh Parwaiz",
     "Fazlurrahman Khan",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Mohammad Hilni Harunsani",
     "Young‐Mog Kim",
     "Mohammad Mansoob Khan"
@@ -882,7 +882,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-443-28913-2.00020-4",
    "url": "https://doi.org/10.1016/b978-0-443-28913-2.00020-4",
-   "citations": 7,
+   "citations": 6,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -924,7 +924,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.microc.2025.113286",
    "url": "https://doi.org/10.1016/j.microc.2025.113286",
-   "citations": 30,
+   "citations": 31,
    "authors": [
     "Kaviyapriya Kirubanithy",
     "Amutha Santhanam",
@@ -1081,7 +1081,7 @@
    "authors": [
     "Shaikh Parwaiz",
     "Fazlurrahman Khan",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Mohammad Hilni Harunsani",
     "Young‐Mog Kim",
     "Mohammad Mansoob Khan"
@@ -1124,7 +1124,7 @@
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Young‐Mog Kim",
     "Mohammad Mansoob Khan"
    ],
@@ -1283,7 +1283,7 @@
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Young‐Mog Kim",
     "Mohammad Mansoob Khan"
    ],
@@ -1300,7 +1300,7 @@
    "citations": 50,
    "authors": [
     "Ashmalina Rahman",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Mohammad Mansoob Khan"
    ],
    "oa": false
@@ -1317,7 +1317,7 @@
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Ai Ling Tan",
     "Young‐Mog Kim",
     "Mohammad Mansoob Khan"
@@ -1370,7 +1370,7 @@
    "authors": [
     "Khadijat Olabisi Abdulwahab",
     "Mohammad Mansoob Khan",
-    "James R. Jennings"
+    "James Robert Jennings"
    ],
    "oa": false
   },
@@ -1485,7 +1485,7 @@
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Young‐Mog Kim",
     "Mohammad Mansoob Khan"
    ],
@@ -1662,7 +1662,7 @@
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Young‐Mog Kim",
     "Mohammad Mansoob Khan"
    ],
@@ -1717,7 +1717,7 @@
    "authors": [
     "Yarub Al-Douri",
     "Mohammad Mansoob Khan",
-    "James R. Jennings"
+    "James Robert Jennings"
    ],
    "oa": false
   },
@@ -1973,7 +1973,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mssp.2023.107547",
    "url": "https://doi.org/10.1016/j.mssp.2023.107547",
-   "citations": 59,
+   "citations": 60,
    "authors": [
     "Asyiqin Zulkiflee",
     "Mohammad Mansoob Khan",
@@ -2027,7 +2027,7 @@
    "authors": [
     "Khadijat Olabisi Abdulwahab",
     "Mohammad Mansoob Khan",
-    "James R. Jennings"
+    "James Robert Jennings"
    ],
    "oa": true
   },
@@ -2511,10 +2511,10 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.2c01314",
    "url": "https://doi.org/10.1021/acsomega.2c01314",
-   "citations": 156,
+   "citations": 157,
    "authors": [
     "Ashmalina Rahman",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Ai Ling Tan",
     "Mohammad Mansoob Khan"
    ],
@@ -2703,7 +2703,7 @@
    "authors": [
     "Yarub Al-Douri",
     "Mohammad Mansoob Khan",
-    "James R. Jennings",
+    "James Robert Jennings",
     "Alaa Farag Abd El-Rehim"
    ],
    "oa": false
@@ -3062,7 +3062,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-021-02530-w",
    "url": "https://doi.org/10.1007/s00449-021-02530-w",
-   "citations": 143,
+   "citations": 144,
    "authors": [
     "Ashmalina Rahman",
     "Mohammad Hilni Harunsani",
