@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "count": 290,
  "citation_source": "OpenAlex",
  "items": [
@@ -203,7 +203,7 @@
    "type": "Journal article",
    "doi": "10.1080/10408347.2026.2658239",
    "url": "https://doi.org/10.1080/10408347.2026.2658239",
-   "citations": 3,
+   "citations": 4,
    "authors": [
     "Mohd Fazal Ur Rehman",
     "Mohammad Muaz Khan",
@@ -1313,7 +1313,7 @@
    "type": "Journal article",
    "doi": "10.1186/s13065-024-01250-y",
    "url": "https://doi.org/10.1186/s13065-024-01250-y",
-   "citations": 21,
+   "citations": 22,
    "authors": [
     "Ashmalina Rahman",
     "Fazlurrahman Khan",
@@ -2094,7 +2094,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-023-02878-1",
    "url": "https://doi.org/10.1007/s00449-023-02878-1",
-   "citations": 15,
+   "citations": 16,
    "authors": [
     "Mohammad Mansoob Khan",
     "Shaidatul Najihah Matussin",
@@ -2575,7 +2575,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-323-91611-0.00006-2",
    "url": "https://doi.org/10.1016/b978-0-323-91611-0.00006-2",
-   "citations": 8,
+   "citations": 9,
    "authors": [
     "Manahil Bakhtiar",
     "Farman Ali",
@@ -2938,7 +2938,7 @@
    "type": "Journal article",
    "doi": "10.1039/d1tb00248a",
    "url": "https://doi.org/10.1039/d1tb00248a",
-   "citations": 179,
+   "citations": 180,
    "authors": [
     "Siti Najihah Naidi",
     "Mohammad Hilni Harunsani",
@@ -2955,7 +2955,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mssp.2021.105761",
    "url": "https://doi.org/10.1016/j.mssp.2021.105761",
-   "citations": 63,
+   "citations": 64,
    "authors": [
     "Ashmalina Rahman",
     "Mohammad Hilni Harunsani",
@@ -3726,7 +3726,7 @@
     "Francisco J. Gracia",
     "Adam Fraser Lee",
     "Mohammad Mansoob Khan",
-    "M.A. Gracia-Pinilla"
+    "Miguel Angel Gracia-Pinilla"
    ],
    "oa": true
   },

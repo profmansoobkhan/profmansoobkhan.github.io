@@ -375,6 +375,16 @@
     "h_index": 72,
     "i10_index": 193
    }
+  },
+  {
+   "date": "2026-12-20",
+   "publications": 290,
+   "openalex": {
+    "citations": 19531,
+    "h_index": 72,
+    "i10_index": 186
+   },
+   "scholar": null
   }
  ]
 }
