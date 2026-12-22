@@ -1,8 +1,20 @@
 {
  "updated": "2026-12-22",
- "count": 290,
+ "count": 291,
  "citation_source": "OpenAlex",
  "items": [
+  {
+   "title": "Photoreforming of biomass to clean hydrogen: A critical review of catalysts, reaction parameters, scale-up, and industrial readiness",
+   "year": 2027,
+   "month": 3,
+   "venue": "Renewable and Sustainable Energy Reviews",
+   "type": "Journal article",
+   "doi": "10.1016/j.rser.2026.117847",
+   "url": "https://doi.org/10.1016/j.rser.2026.117847",
+   "citations": null,
+   "authors": [],
+   "oa": false
+  },
   {
    "title": "Advancements in Eu2O3-functionalized heterostructures: Synthetic pathways, performance mechanisms, and multi-functional sustainable applications",
    "year": 2027,
@@ -1332,7 +1344,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mtcomm.2024.108775",
    "url": "https://doi.org/10.1016/j.mtcomm.2024.108775",
-   "citations": 14,
+   "citations": 15,
    "authors": [
     "Shaidatul Najihah Matussin",
     "Mohammad Hilni Harunsani",
@@ -1594,7 +1606,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.plaphy.2024.108674",
    "url": "https://doi.org/10.1016/j.plaphy.2024.108674",
-   "citations": 202,
+   "citations": 203,
    "authors": [
     "Bisma Hilal",
     "Mohammad Mansoob Khan",
@@ -3396,7 +3408,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-018-2012-2",
    "url": "https://doi.org/10.1007/s00449-018-2012-2",
-   "citations": 129,
+   "citations": 130,
    "authors": [
     "Azhar Ullah Khan",
     "M. Rizwan Khan",
@@ -3991,7 +4003,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5nj03478g",
    "url": "https://doi.org/10.1039/c5nj03478g",
-   "citations": 767,
+   "citations": 768,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4485,7 +4497,7 @@
    "title": "Mixed culture electrochemically active biofilms and their microscopic and spectroelectrochemical studies",
    "year": 2014,
    "month": null,
-   "venue": null,
+   "venue": "ACS Sustainable Chemistry & Engineering",
    "type": "Journal article",
    "doi": "10.1021/sc400330r",
    "url": "https://doi.org/10.1021/sc400330r",
@@ -4536,7 +4548,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3ta14052k",
    "url": "https://doi.org/10.1039/c3ta14052k",
-   "citations": 935,
+   "citations": 936,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
