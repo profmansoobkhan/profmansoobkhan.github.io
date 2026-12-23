@@ -4,6 +4,21 @@
  "citation_source": "OpenAlex",
  "items": [
   {
+   "title": "Absorption Spectroscopy in Solar Energy and Photovoltaics",
+   "year": 2027,
+   "month": 3,
+   "venue": "Fundamentals of Absorption Spectroscopy",
+   "type": "Book chapter",
+   "doi": "10.1016/b978-0-443-49086-6.00010-x",
+   "url": "https://doi.org/10.1016/b978-0-443-49086-6.00010-x",
+   "citations": 0,
+   "authors": [
+    "Shaikh Parwaiz",
+    "Mohammad Mansoob Khan"
+   ],
+   "oa": false
+  },
+  {
    "title": "Photoreforming of biomass to clean hydrogen: A critical review of catalysts, reaction parameters, scale-up, and industrial readiness",
    "year": 2027,
    "month": 3,
@@ -11,8 +26,16 @@
    "type": "Journal article",
    "doi": "10.1016/j.rser.2026.117847",
    "url": "https://doi.org/10.1016/j.rser.2026.117847",
-   "citations": null,
-   "authors": [],
+   "citations": 0,
+   "authors": [
+    "Hayat Ali Haddad",
+    "Meshal Aljohani",
+    "Amal Abdulrahman",
+    "Mohammed Qasem Alfaifi",
+    "Ayman Alzahrani",
+    "Amal BaQais",
+    "Mohammad Mansoob Khan"
+   ],
    "oa": false
   },
   {
@@ -29,21 +52,6 @@
     "Mohammad Mansoob Khan"
    ],
    "oa": true
-  },
-  {
-   "title": "Catalytic glycolysis of poly(ethylene terephthalate): fundamentals, catalyst systems, and future perspectives",
-   "year": 2027,
-   "month": 1,
-   "venue": "Inorganic Chemistry Communications",
-   "type": "Journal article",
-   "doi": "10.1016/j.inoche.2026.117727",
-   "url": "https://doi.org/10.1016/j.inoche.2026.117727",
-   "citations": 0,
-   "authors": [
-    "Aswin Falahudin",
-    "Mohammad Mansoob Khan"
-   ],
-   "oa": false
   },
   {
    "title": "Cobalt titanate: A versatile ilmenite for next-generation energy and catalytic applications",
@@ -248,7 +256,7 @@
    "type": "Journal article",
    "doi": "10.1007/s44442-025-00049-3",
    "url": "https://doi.org/10.1007/s44442-025-00049-3",
-   "citations": 9,
+   "citations": 10,
    "authors": [
     "Youngku Sohn",
     "Mohammad Mansoob Khan"
@@ -320,7 +328,7 @@
    "type": "Journal article",
    "doi": "10.1021/acs.jced.5c00578",
    "url": "https://doi.org/10.1021/acs.jced.5c00578",
-   "citations": 16,
+   "citations": 17,
    "authors": [
     "Aswin Falahudin",
     "Numpon Insin",
@@ -1511,7 +1519,7 @@
    "type": "Journal article",
    "doi": "10.1007/s11243-024-00584-9",
    "url": "https://doi.org/10.1007/s11243-024-00584-9",
-   "citations": 19,
+   "citations": 20,
    "authors": [
     "Abdul Wafi",
     "Liszulfah Roza",
@@ -1606,7 +1614,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.plaphy.2024.108674",
    "url": "https://doi.org/10.1016/j.plaphy.2024.108674",
-   "citations": 203,
+   "citations": 204,
    "authors": [
     "Bisma Hilal",
     "Mohammad Mansoob Khan",
@@ -2035,7 +2043,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.3c01199",
    "url": "https://doi.org/10.1021/acsomega.3c01199",
-   "citations": 136,
+   "citations": 137,
    "authors": [
     "Khadijat Olabisi Abdulwahab",
     "Mohammad Mansoob Khan",
@@ -2523,7 +2531,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.2c01314",
    "url": "https://doi.org/10.1021/acsomega.2c01314",
-   "citations": 159,
+   "citations": 160,
    "authors": [
     "Ashmalina Rahman",
     "James Robert Jennings",
@@ -2696,7 +2704,7 @@
    "type": "Journal article",
    "doi": "10.1039/d1nj04346c",
    "url": "https://doi.org/10.1039/d1nj04346c",
-   "citations": 171,
+   "citations": 172,
    "authors": [
     "Ashmalina Rahman",
     "Mohammad Mansoob Khan"
@@ -2917,7 +2925,7 @@
    "type": "Book",
    "doi": "10.1016/c2019-0-01819-5",
    "url": "https://doi.org/10.1016/c2019-0-01819-5",
-   "citations": 70,
+   "citations": 71,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -3708,7 +3716,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jphotochem.2017.12.011",
    "url": "https://doi.org/10.1016/j.jphotochem.2017.12.011",
-   "citations": 102,
+   "citations": 103,
    "authors": [
     "R. Saravanan",
     "Shilpi Agarwal",
@@ -4003,7 +4011,7 @@
    "type": "Journal article",
    "doi": "10.1039/c5nj03478g",
    "url": "https://doi.org/10.1039/c5nj03478g",
-   "citations": 768,
+   "citations": 769,
    "authors": [
     "Sajid Ali Ansari",
     "Mohammad Mansoob Khan",
@@ -4515,7 +4523,7 @@
    "title": "Optimization of positively charged gold nanoparticles synthesized using a stainless-steel mesh and its application for colorimetric hydrogen peroxide detection",
    "year": 2014,
    "month": null,
-   "venue": null,
+   "venue": "Journal of Industrial and Engineering Chemistry",
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.09.023",
    "url": "https://doi.org/10.1016/j.jiec.2013.09.023",
@@ -4576,7 +4584,7 @@
    "title": "Highly visible light active Ag@ZnO nanocomposites synthesized by gel-combustion route",
    "year": 2013,
    "month": 8,
-   "venue": null,
+   "venue": "Journal of Industrial and Engineering Chemistry",
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.08.006",
    "url": "https://doi.org/10.1016/j.jiec.2013.08.006",
