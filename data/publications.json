@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "count": 291,
  "citation_source": "OpenAlex",
  "items": [
@@ -4515,7 +4515,7 @@
    "title": "Optimization of positively charged gold nanoparticles synthesized using a stainless-steel mesh and its application for colorimetric hydrogen peroxide detection",
    "year": 2014,
    "month": null,
-   "venue": "Journal of Industrial and Engineering Chemistry",
+   "venue": null,
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.09.023",
    "url": "https://doi.org/10.1016/j.jiec.2013.09.023",
@@ -4576,7 +4576,7 @@
    "title": "Highly visible light active Ag@ZnO nanocomposites synthesized by gel-combustion route",
    "year": 2013,
    "month": 8,
-   "venue": "Journal of Industrial and Engineering Chemistry",
+   "venue": null,
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.08.006",
    "url": "https://doi.org/10.1016/j.jiec.2013.08.006",
