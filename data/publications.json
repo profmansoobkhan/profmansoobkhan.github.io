@@ -832,7 +832,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-443-28913-2.00022-8",
    "url": "https://doi.org/10.1016/b978-0-443-28913-2.00022-8",
-   "citations": 2,
+   "citations": 3,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -1026,7 +1026,7 @@
    "title": "Recent Advances in Photocatalytic Reactor Design and Process Optimization for Effluent Treatment",
    "year": 2025,
    "month": null,
-   "venue": "ACS symposium series",
+   "venue": "ACS Symposium Series",
    "type": "Journal article",
    "doi": "10.1021/bk-2025-1518.ch007",
    "url": "https://doi.org/10.1021/bk-2025-1518.ch007",
@@ -2925,7 +2925,7 @@
    "type": "Book",
    "doi": "10.1016/c2019-0-01819-5",
    "url": "https://doi.org/10.1016/c2019-0-01819-5",
-   "citations": 71,
+   "citations": 72,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -4306,7 +4306,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jcis.2014.06.026",
    "url": "https://doi.org/10.1016/j.jcis.2014.06.026",
-   "citations": 135,
+   "citations": 136,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4556,7 +4556,7 @@
    "type": "Journal article",
    "doi": "10.1039/c3ta14052k",
    "url": "https://doi.org/10.1039/c3ta14052k",
-   "citations": 936,
+   "citations": 937,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
