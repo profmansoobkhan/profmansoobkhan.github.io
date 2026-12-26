@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "count": 291,
  "citation_source": "OpenAlex",
  "items": [
@@ -2824,7 +2824,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-12-820498-6.00001-9",
    "url": "https://doi.org/10.1016/b978-0-12-820498-6.00001-9",
-   "citations": 38,
+   "citations": 39,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
