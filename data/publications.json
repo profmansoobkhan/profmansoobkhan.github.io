@@ -136,7 +136,7 @@
    "type": "Journal article",
    "doi": "10.1007/s43994-026-00326-w",
    "url": "https://doi.org/10.1007/s43994-026-00326-w",
-   "citations": 0,
+   "citations": 1,
    "authors": [
     "Shaikh Parwaiz",
     "Mohammad Mansoob Khan"
@@ -748,7 +748,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-443-28913-2.00003-4",
    "url": "https://doi.org/10.1016/b978-0-443-28913-2.00003-4",
-   "citations": 27,
+   "citations": 28,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -902,7 +902,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-443-28913-2.00020-4",
    "url": "https://doi.org/10.1016/b978-0-443-28913-2.00020-4",
-   "citations": 8,
+   "citations": 7,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -1581,7 +1581,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.jece.2024.113175",
    "url": "https://doi.org/10.1016/j.jece.2024.113175",
-   "citations": 50,
+   "citations": 51,
    "authors": [
     "Shaikh Parwaiz",
     "Mohammad Mansoob Khan"
@@ -4486,7 +4486,7 @@
    "title": "Enhanced thermoelectric performance and ammonia sensing properties of sulfonated polyaniline/graphene thin films",
    "year": 2014,
    "month": null,
-   "venue": "Materials Letters",
+   "venue": null,
    "type": "Journal article",
    "doi": "10.1016/j.matlet.2013.09.098",
    "url": "https://doi.org/10.1016/j.matlet.2013.09.098",
