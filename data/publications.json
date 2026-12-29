@@ -594,7 +594,7 @@
    "type": "Book chapter",
    "doi": "10.1016/b978-0-443-28913-2.00012-5",
    "url": "https://doi.org/10.1016/b978-0-443-28913-2.00012-5",
-   "citations": 2,
+   "citations": 3,
    "authors": [
     "Mohammad Mansoob Khan"
    ],
@@ -2407,7 +2407,7 @@
    "type": "Journal article",
    "doi": "10.3390/catal12111338",
    "url": "https://doi.org/10.3390/catal12111338",
-   "citations": 44,
+   "citations": 45,
    "authors": [
     "Mohammad Mansoob Khan",
     "Ashmalina Rahman"
@@ -2579,7 +2579,7 @@
    "type": "Journal article",
    "doi": "10.1007/s00449-022-02713-z",
    "url": "https://doi.org/10.1007/s00449-022-02713-z",
-   "citations": 29,
+   "citations": 30,
    "authors": [
     "Mohammad Mansoob Khan",
     "Shaidatul Najihah Matussin",
@@ -2616,7 +2616,7 @@
    "type": "Journal article",
    "doi": "10.1007/s12668-022-00956-4",
    "url": "https://doi.org/10.1007/s12668-022-00956-4",
-   "citations": 31,
+   "citations": 32,
    "authors": [
     "Siti Najihah Naidi",
     "Mohammad Hilni Harunsani",
@@ -3845,7 +3845,7 @@
    "type": "Journal article",
    "doi": "10.1038/s41598-017-06139-6",
    "url": "https://doi.org/10.1038/s41598-017-06139-6",
-   "citations": 331,
+   "citations": 333,
    "authors": [
     "Mohammad Ehtisham Khan",
     "Mohammad Mansoob Khan",
@@ -4343,7 +4343,7 @@
    "type": "Journal article",
    "doi": "10.1021/ie500986n",
    "url": "https://doi.org/10.1021/ie500986n",
-   "citations": 400,
+   "citations": 401,
    "authors": [
     "Mohammad Mansoob Khan",
     "Sajid Ali Ansari",
@@ -4584,7 +4584,7 @@
    "title": "Highly visible light active Ag@ZnO nanocomposites synthesized by gel-combustion route",
    "year": 2013,
    "month": 8,
-   "venue": "Journal of Industrial and Engineering Chemistry",
+   "venue": null,
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.08.006",
    "url": "https://doi.org/10.1016/j.jiec.2013.08.006",
