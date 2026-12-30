@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "updated_utc": "2026-12-30T01:53Z",
+ "updated_utc": "2026-12-30T11:42Z",
  "primary": {
   "source": "Google Scholar",
   "citations": 21201,
@@ -18,7 +18,7 @@
  },
  "books": 6,
  "openalex": {
-  "citations": 19772,
+  "citations": 19787,
   "h_index": 73,
   "i10_index": 189,
   "indexed_works": 317,
@@ -55,17 +55,17 @@
    },
    {
     "year": 2018,
-    "citations": 1382,
+    "citations": 1387,
     "works": 23
    },
    {
     "year": 2019,
-    "citations": 1518,
+    "citations": 1520,
     "works": 8
    },
    {
     "year": 2020,
-    "citations": 1568,
+    "citations": 1569,
     "works": 12
    },
    {
@@ -75,31 +75,31 @@
    },
    {
     "year": 2022,
-    "citations": 1753,
+    "citations": 1754,
     "works": 24
    },
    {
     "year": 2023,
-    "citations": 1937,
+    "citations": 1938,
     "works": 32
    },
    {
     "year": 2024,
-    "citations": 2261,
+    "citations": 2262,
     "works": 34
    },
    {
     "year": 2025,
-    "citations": 2292,
+    "citations": 2293,
     "works": 55
    },
    {
     "year": 2026,
-    "citations": 2190,
+    "citations": 2193,
     "works": 15
    }
   ],
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "url": "https://openalex.org/A5036505076",
   "checked": "2026-12-30"
  },
