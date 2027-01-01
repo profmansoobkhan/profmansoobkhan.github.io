@@ -516,12 +516,12 @@
    "date": "2027-01-01",
    "publications": 291,
    "openalex": {
-    "citations": 19795,
+    "citations": 19814,
     "h_index": 73,
     "i10_index": 189
    },
    "scholar": {
-    "citations": 21214,
+    "citations": 21224,
     "h_index": 72,
     "i10_index": 195
    }
