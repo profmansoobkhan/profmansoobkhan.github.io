@@ -328,7 +328,7 @@
    "type": "Journal article",
    "doi": "10.1021/acs.jced.5c00578",
    "url": "https://doi.org/10.1021/acs.jced.5c00578",
-   "citations": 17,
+   "citations": 18,
    "authors": [
     "Aswin Falahudin",
     "Numpon Insin",
@@ -1175,7 +1175,7 @@
    "type": "Journal article",
    "doi": "10.1016/j.mssp.2024.108634",
    "url": "https://doi.org/10.1016/j.mssp.2024.108634",
-   "citations": 39,
+   "citations": 40,
    "authors": [
     "Mohammad Mansoob Khan",
     "Khadijat Olabisi Abdulwahab"
@@ -1439,7 +1439,7 @@
    "type": "Journal article",
    "doi": "10.1021/acsomega.3c10416",
    "url": "https://doi.org/10.1021/acsomega.3c10416",
-   "citations": 9,
+   "citations": 10,
    "authors": [
     "Shaidatul Najihah Matussin",
     "Fazlurrahman Khan",
@@ -4523,7 +4523,7 @@
    "title": "Optimization of positively charged gold nanoparticles synthesized using a stainless-steel mesh and its application for colorimetric hydrogen peroxide detection",
    "year": 2014,
    "month": null,
-   "venue": null,
+   "venue": "Journal of Industrial and Engineering Chemistry",
    "type": "Journal article",
    "doi": "10.1016/j.jiec.2013.09.023",
    "url": "https://doi.org/10.1016/j.jiec.2013.09.023",
