@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01",
- "updated_utc": "2027-01-01T12:28Z",
+ "updated": "2027-01-02",
+ "updated_utc": "2027-01-02T01:59Z",
  "primary": {
   "source": "Google Scholar",
   "citations": 21224,
@@ -106,7 +106,7 @@
   ],
   "as_of": "2027-01-01",
   "url": "https://openalex.org/A5036505076",
-  "checked": "2027-01-01"
+  "checked": "2027-01-02"
  },
  "scholar": {
   "citations": 21224,
